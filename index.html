@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application information | MUC Disaster Recovery</title>
+<meta name="description" content="Public information about the personal MUC Disaster Recovery backup utility.">
+<style>*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172332;background:#f6f8fb}header{background:#fff;border-bottom:1px solid #dce3eb}nav{max-width:800px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav a{color:#244965}nav a.brand{font-weight:700;text-decoration:none;color:#172332}main{max-width:800px;margin:48px auto;padding:0 24px}article{background:#fff;border:1px solid #dce3eb;border-radius:12px;padding:clamp(24px,5vw,48px)}h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.2;margin:0 0 20px}h2{font-size:1.2rem;margin:30px 0 10px}p,li{margin:0 0 12px}a{color:#07588a}a:focus-visible{outline:3px solid #2472a9;outline-offset:3px}.subtle{color:#526473}footer{max-width:800px;margin:0 auto 32px;padding:0 24px;color:#526473;font-size:0.9rem}</style>
+</head>
+<body>
+<header><nav aria-label="Site navigation"><a class="brand" href="index.html">MUC Disaster Recovery</a><a href="privacy.html">Privacy policy</a></nav></header>
+<main><article>
+<h1>MUC Disaster Recovery</h1>
+<p>MUC Disaster Recovery is a personal, owner-operated backup and recovery utility. It preserves approved project files and engineering records in an encrypted backup repository stored in the owner's private Google Drive account.</p>
+<h2>What it does</h2>
+<p>The utility uses established backup and transfer tools to create versioned encrypted recovery points, verify backup integrity, and restore files after device failure or accidental data loss. It is intended for the project owner's personal use, not as a service for the general public.</p>
+<h2>Why Google Drive access is needed</h2>
+<p>The utility uses the Google Drive API to upload, retrieve and verify its own backup files and repository metadata. The requested Google Drive permission is the limited <code>drive.file</code> scope, not unrestricted access to the owner's Drive. The owner authorizes access through Google OAuth and can revoke that authorization.</p>
+<p>Backup content is encrypted on the owner's device before upload. This public information site does not provide access to the private backup repository or request Google sign-in.</p>
+<h2>Privacy and support</h2>
+<p>Read the <a href="privacy.html">Privacy policy</a> for details about the utility's handling of Google user data, credentials, retention and access controls. For support, use the developer contact shown on the application’s Google OAuth consent screen.</p>
+</article></main>
+<footer>Personal project · <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
